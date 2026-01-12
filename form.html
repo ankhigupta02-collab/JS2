@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/notiflix@3.2.8/src/notiflix.min.css" rel="stylesheet"></linl>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        form{
+            display:flex;
+            flex-direction: column;
+            gap:10px;
+            width:70vh;
+            margin:auto;
+            background-color: rgb(75, 3, 3);
+            padding: 2rem;
+            border-radius: 2rem;
+        }
+        input{
+            width:max-content;
+            margin:auto;
+        }
+        h2{
+            margin:auto;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h2>Sign In</h2>
+        <input type="text" placeholder="Enter Your Name" id="name">
+        <p></p>
+        <input type="email" placeholder="Enter Your Email" id="email">
+        <input type="number" placeholder="Enter Your mobile number" id="mobile">
+        <input type="password" placeholder="enter password" id="password">
+        <input type="password" placeholder="confirm password" id="cnfpassword">
+        <input type="submit" id="btn">
+    </form>
+    <script src="https://cdn.jsdelivr.net/npm/notiflix@3.2.8/dist/notiflix-aio-3.2.8.min.js"> </script>
+    <script>
+        const submit=document.getElementById("btn");
+        const nameField=document.getElementById("name");
+        submit.addEventListener('click',handleFormSubmission)
+        function handleFormSubmission(e){
+            e.preventDefault();
+            if(nameField.value.length<3) Notiflix.Notify.failure("invalid name")
+            if(validateMail(mail.value)){
+                Notiflix.Notify.failure("invalid email")
+            }
+        }
+        function validateMail(mail){
+        return(mail.includes("@") && mai.split("@")[1].length>3);
+        }
+    </script>
+</body>
+</html>

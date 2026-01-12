@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Current Time</h3>
+    <p>00:00:00</p>
+    <script>
+        const p_tag=document.querySelector("p")
+        // let date=new Date();
+        // let hours=date.getHours();
+        // let minutes=date.getMinutes();
+        // let second=date.getSeconds();
+        // console.log(hours,minutes,second)
+        // p_tag.innerHTML=`${hours}:${minutes}:${second}`
+        setInterval(function(){
+            let date=new Date();
+        let hours=date.getHours();
+        let minutes=date.getMinutes();
+        let second=date.getSeconds();
+        p_tag.innerHTML=`${hours}:${minutes}:${second}`
+        })
+        // setTimeout(function(){
+        //     console.log("hello world");
+        // },3000)
+        // let count=0
+        // let id=setInterval(function(){
+        //     count++;
+        //     console.log("hello world",count,"id:",id);
+        //     if (count===4){
+        //         clearInterval(id)
+        //     }
+        // },2000)
+    </script>
+</body>
+</html>
